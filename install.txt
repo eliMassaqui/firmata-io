@@ -1,0 +1,3 @@
+npm install johnny-five@1.5.0
+npm install serialport@10.5.0
+npm install firmata-io@2.3.0
